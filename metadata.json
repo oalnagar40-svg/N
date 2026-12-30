@@ -1,0 +1,6 @@
+{
+  "name": "Kalkyl",
+  "description": "Precision standard, scientific, unit conversion, and financial calculator with calculation history and interactive growth charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
